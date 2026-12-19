@@ -1,5 +1,6 @@
 
 import hashlib
+import urllib.request
 import json
 from pathlib import Path
 
@@ -25,12 +26,35 @@ def main():
 
     documents_folder = Path("data/documents")
     manifest_path = Path("data/ingestion_manifest.json")
+    documents_folder.mkdir(parents=True, exist_ok=True)
+
+    pdf_path = documents_folder / "microsoft_annual_report_2025.pdf"
+
+    PDF_URL = (
+    "https://github.com/SriHari-784/FinDoc-AI/releases/download/"
+    "v1.0.0/microsoft_annual_report_2025.pdf"
+)
+
+    if not pdf_path.exists():
+
+        print("Downloading Microsoft Annual Report...")
+
+        urllib.request.urlretrieve(
+        PDF_URL,
+        pdf_path
+    )
+
+        print("PDF downloaded successfully.")
 
     # Load previously ingested document records
     if manifest_path.exists():
         with open(manifest_path, "r") as file:
             manifest = json.load(file)
     else:
+        manifest = {}
+
+    # Force ingestion if the vector database does not exist
+    if not Path("chroma_db").exists():
         manifest = {}
 
     # Discover PDF files
@@ -59,19 +83,19 @@ def main():
 
         files_to_process.append((pdf_file, file_hash))
 
-    if not deleted_files and not files_to_process:
-        print("\nAll documents are already up to date.")
-        print("Total chunks in database:", vector_store._collection.count())
-        return
-
     # Connect to existing database
     embeddings = get_embedding_model()
 
     vector_store = Chroma(
-        collection_name="findoc_documents",
-        embedding_function=embeddings,
-        persist_directory="chroma_db"
-    )
+    collection_name="findoc_documents",
+    embedding_function=embeddings,
+    persist_directory="chroma_db"
+)
+
+    if not deleted_files and not files_to_process:
+        print("\nAll documents are already up to date.")
+        print("Total chunks in database:", vector_store._collection.count())
+        return
 
     # Remove chunks belonging to deleted PDFs
     for filename in deleted_files:

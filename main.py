@@ -1,4 +1,6 @@
 
+
+from ingest import main as run_ingestion
 from config.embeddings import get_embedding_model
 from config.llm import get_llm
 from langchain_chroma import Chroma
@@ -12,6 +14,7 @@ from retrieval.reranker import load_reranker, rerank_documents
 
 
 def initialize_pipeline():
+    run_ingestion()
 
     embeddings = get_embedding_model()
 
