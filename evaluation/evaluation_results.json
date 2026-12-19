@@ -1,0 +1,116 @@
+{
+    "total_questions": 10,
+    "retrieval_metrics": {
+        "precision_at_8": 0.15,
+        "recall_at_8": 1.0,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.5702380952380952
+    },
+    "answer_metrics": {
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+    },
+    "individual_results": [
+        {
+            "question": "What was Microsoft's total revenue in 2025?",
+            "precision": 0.25,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 1.0,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total operating income in 2025?",
+            "precision": 0.25,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.25,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total revenue in 2024?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 1.0,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total operating income in 2024?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.14285714285714285,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total net income in 2025?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.16666666666666666,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total net income in 2024?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.14285714285714285,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total cash and cash equivalents at the end of 2025?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 1.0,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's total long-term debt in 2025?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.5,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "What was Microsoft's Intelligent Cloud revenue in 2025?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.5,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        },
+        {
+            "question": "How much did Microsoft spend on research and development in 2025?",
+            "precision": 0.125,
+            "recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 1.0,
+            "correctness": 1,
+            "faithfulness": 1,
+            "relevance": 1
+        }
+    ]
+}

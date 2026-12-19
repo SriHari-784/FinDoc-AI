@@ -1,0 +1,85 @@
+
+[
+    {
+        "question": "What was Microsoft's total revenue in 2025?",
+        "relevant_chunk_ids": [
+            "f7603320fc3cda75688ca8ec6f8e824b",
+            "f560b22b3a48783d493a3118f171364b"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total revenue of $281,724 million in fiscal year 2025."
+    },
+    {
+        "question": "What was Microsoft's total operating income in 2025?",
+        "relevant_chunk_ids": [
+            "f7603320fc3cda75688ca8ec6f8e824b",
+            "04290ffc3eec763ea43b9694b0e2d314"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total operating income of $128,528 million in fiscal year 2025."
+    },
+    {
+        "question": "What was Microsoft's total revenue in 2024?",
+        "relevant_chunk_ids": [
+            "f560b22b3a48783d493a3118f171364b"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total revenue of $245,122 million in fiscal year 2024."
+    },
+    {
+        "question": "What was Microsoft's total operating income in 2024?",
+        "relevant_chunk_ids": [
+            "d9e14f1544817da7930ef7b2f017e09b"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total operating income of $109,433 million in fiscal year 2024."
+    },
+    {
+        "question": "What was Microsoft's total net income in 2025?",
+        "relevant_chunk_ids": [
+            "d9e14f1544817da7930ef7b2f017e09b"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total net income of $101,832 million in fiscal year 2025."
+    },
+    {
+        "question": "What was Microsoft's total net income in 2024?",
+        "relevant_chunk_ids": [
+            "d9e14f1544817da7930ef7b2f017e09b"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported total net income of $88,136 million in fiscal year 2024."
+    },
+    {
+        "question": "What was Microsoft's total cash and cash equivalents at the end of 2025?",
+        "relevant_chunk_ids": [
+            "25fc16791b5c0ec7c5541724519cd84f"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft reported cash and cash equivalents of $30,242 million at the end of fiscal year 2025."
+    },
+    {
+        "question": "What was Microsoft's total long-term debt in 2025?",
+        "relevant_chunk_ids": [
+            "050bef644935fc087dc0f45a977e1adc"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft's long-term debt, excluding the current portion, was approximately $40,152 million in 2025."
+    },
+    {
+        "question": "What was Microsoft's Intelligent Cloud revenue in 2025?",
+        "relevant_chunk_ids": [
+            "b6ea854f77da0900fcd40680bd98dd9d"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft's Intelligent Cloud segment generated revenue of $106,265 million in fiscal year 2025."
+    },
+    {
+        "question": "How much did Microsoft spend on research and development in 2025?",
+        "relevant_chunk_ids": [
+            "1b744d9889382b221a2f9cf472451880"
+        ],
+        "source": "microsoft_annual_report_2025.pdf",
+        "reference_answer": "Microsoft spent $32,488 million on research and development in fiscal year 2025."
+    }
+]
